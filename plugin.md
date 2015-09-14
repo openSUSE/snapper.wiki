@@ -1,4 +1,4 @@
-# Script Plugin Ideas
+# [Script Plugin Ideas](https://github.com/openSUSE/snapper/issues/28)
 
 ### Use Cases
 
