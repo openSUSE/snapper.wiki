@@ -4,4 +4,4 @@
 
 1. Replace existing grub hooks.
 
-2. Allow scripts to avoid snapshot creation, e.g. when disk is spin-down.
+2. Allow scripts to avoid snapshot creation, e.g. when disk is [spun-down](https://github.com/openSUSE/snapper/issues/29).
