@@ -1,3 +1,1 @@
-Welcome to the snapper wiki!
-
-http://snapper.io/
+Information about snapper is maintained on http://snapper.io/.
