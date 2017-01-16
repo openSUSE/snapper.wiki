@@ -55,8 +55,8 @@ https://build.opensuse.org/package/show/filesystems/snapper) project (it links
 to the *filesystems:snapper* project).
 
 The reason for a separate *filesystems:snapper* project is that the *filesystems*
-builds the package only for (open)SUSE distributions while snapper wants to
-more distributions.
+project builds the packages only for the (open)SUSE distributions while snapper
+wants to support more (even non-SUSE) distributions.
 
 ### Automatic Package Submission
 
